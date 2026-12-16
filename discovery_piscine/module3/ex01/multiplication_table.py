@@ -3,4 +3,4 @@ print("Enter the number")
 num = int(input())
 
 for i in range(0, 10):
-    print(f"{num} * {i} = {num * i}")
+    print(f"{i} * {num} = {num * i}")
