@@ -1,8 +1,5 @@
 #!/usr/bin/env python3
+import sys
 
-parameter = input()
-if parameter == 0:
-    print(f"Number of parameters:0")
-else:
-    print(f"Number of parameters: + {len(parameter.split())}")
-
+parameter = len(sys.argv) - 1
+print(parameter)
